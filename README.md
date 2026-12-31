@@ -1,7 +1,7 @@
 # Spatiotemporal Urban Growth Analysis & CA–ML Projection: Bilaspur City (1995–2035)
 
-<!-- Replace YOUR_ZENODO_ID after creating v1.0.0 release on Zenodo -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.YOUR_ZENODO_ID.svg)](https://doi.org/10.5281/zenodo.YOUR_ZENODO_ID)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25833131.svg)](https://doi.org/10.5281/zenodo.25833131)
+
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--4846--1023-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-4846-1023)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
