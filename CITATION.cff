@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this workflow, dataset, or poster, please cite it as below."
+title: "Spatiotemporal Urban Growth Analysis and CA-ML Projection for Bilaspur City, Chhattisgarh (1995–2035)"
+authors:
+  - family-names: "Dahariya"
+    given-names: "Yuvraj"
+    orcid: "https://orcid.org/0009-0000-4846-1023"
+version: "1.0.0"
+date-released: "2026-12-31"
+url: "https://github.com/YuvrajDahariya/bilaspur-urban-growth-1995-2035"
+license: "MIT"
+keywords:
+  - "Urban Growth"
+  - "LULC"
+  - "Cellular Automata"
+  - "Machine Learning"
+  - "Google Earth Engine"
+  - "Remote Sensing"
+  - "Bilaspur"
+  - "Chhattisgarh"
